@@ -1,4 +1,4 @@
-<h1 align="center">🔎 AI Research Agent</h1>
+<h1 align="center"> AI Research Agent</h1>
 
 <p align="center">
 Tool-augmented research assistant built with <b>LangChain 1.x</b>, <b>Gemini</b>, and <b>DuckDuckGo Search</b>.
@@ -209,6 +209,18 @@ Planned / possible upgrades:
 This project is for educational and research purposes.
 </p>
 
-<hr>
+<!-- <hr> -->
 
 <h2 align="center"> Built with LangChain + Gemini</h2>
+
+---
+
+## 👤 Author
+
+**Shreyas J U**  
+_Building the future of agentic interfaces._
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shreyas-J-U)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=react&logoColor=white)](https://shreyas-portfolio-ten.vercel.app/)
+
+---
