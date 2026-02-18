@@ -6,7 +6,7 @@ Tool-augmented research assistant built with <b>LangChain 1.x</b>, <b>Gemini</b>
 
 <hr>
 
-<h2>📌 Project Overview</h2>
+<h2> Project Overview</h2>
 
 <p>
 This project implements a <b>tool-calling AI research agent</b> capable of:
@@ -26,21 +26,21 @@ It demonstrates modern <b>LangChain + LangGraph agent architecture</b> with stru
 
 <hr>
 
-<h2>🚀 Features</h2>
+<h2> Features</h2>
 
 <ul>
-  <li>🔧 Tool-calling agent runtime</li>
-  <li>🌐 DuckDuckGo web search integration</li>
-  <li>🧠 Gemini LLM synthesis</li>
-  <li>📦 Structured Pydantic output</li>
-  <li>⏱️ Timestamp injection</li>
-  <li>🧾 Clean JSON responses</li>
-  <li>🪶 Free-tier compatible (Gemini)</li>
+  <li> Tool-calling agent runtime</li>
+  <li> DuckDuckGo web search integration</li>
+  <li> Gemini LLM synthesis</li>
+  <li> Structured Pydantic output</li>
+  <li> Timestamp injection</li>
+  <li> Clean JSON responses</li>
+  <li> Free-tier compatible (Gemini)</li>
 </ul>
 
 <hr>
 
-<h2>🧱 Architecture</h2>
+<h2> Architecture</h2>
 
 <pre>
 User Query
@@ -69,7 +69,7 @@ Clean Structured Output
 
 <hr>
 
-<h2>📂 Project Structure</h2>
+<h2> Project Structure</h2>
 
 <pre>
 First_Agent/
@@ -83,16 +83,16 @@ First_Agent/
 
 <hr>
 
-<h2>⚙️ Environment Setup</h2>
+<h2> Environment Setup</h2>
 
-<h3>1️⃣ Create Virtual Environment</h3>
+<h3>1️ Create Virtual Environment</h3>
 
 <pre>
 python -m venv venv
 .\venv\Scripts\activate
 </pre>
 
-<h3>2️⃣ Install Dependencies</h3>
+<h3>2️ Install Dependencies</h3>
 
 <pre>
 pip install -r requirements.txt
@@ -100,7 +100,7 @@ pip install -r requirements.txt
 
 <hr>
 
-<h2>🔑 Environment Variables</h2>
+<h2> Environment Variables</h2>
 
 Create a <code>.env</code> file:
 
@@ -113,7 +113,7 @@ https://aistudio.google.com/app/apikey
 
 <hr>
 
-<h2>📦 Dependencies</h2>
+<h2> Dependencies</h2>
 
 <pre>
 langchain
@@ -136,7 +136,7 @@ langchain-google-genai google-generativeai ddgs pydantic python-dotenv
 
 <hr>
 
-<h2>▶️ Running the Project</h2>
+<h2> Running the Project</h2>
 
 <pre>
 python main.py
@@ -150,7 +150,7 @@ Impact of American attack on Venezuela
 
 <hr>
 
-<h2>📊 Example Output</h2>
+<h2> Example Output</h2>
 
 <pre>{
   "question": "Impact of American attack on Venezuela",
@@ -166,7 +166,7 @@ Impact of American attack on Venezuela
 
 <hr>
 
-<h2>🧠 Core Technologies</h2>
+<h2> Core Technologies</h2>
 
 <ul>
   <li><b>LangChain 1.x</b> — Agent orchestration</li>
@@ -178,22 +178,22 @@ Impact of American attack on Venezuela
 
 <hr>
 
-<h2>🛠️ Extending the Agent</h2>
+<h2> Extending the Agent</h2>
 
 Planned / possible upgrades:
 
 <ul>
-  <li>📚 Wikipedia research tool</li>
-  <li>📄 Arxiv academic papers</li>
-  <li>🔗 Citation URL extraction</li>
-  <li>📑 PDF research report export</li>
-  <li>🧭 Multi-agent research planner</li>
-  <li>🌍 Tavily / Serper web search</li>
+  <li> Wikipedia research tool</li>
+  <li> Arxiv academic papers</li>
+  <li> Citation URL extraction</li>
+  <li> PDF research report export</li>
+  <li> Multi-agent research planner</li>
+  <li> Tavily / Serper web search</li>
 </ul>
 
 <hr>
 
-<h2>⚠️ Compatibility Notes</h2>
+<h2> Compatibility Notes</h2>
 
 <ul>
   <li>Recommended Python: <b>3.10 – 3.12</b></li>
@@ -203,7 +203,7 @@ Planned / possible upgrades:
 
 <hr>
 
-<h2>📜 License</h2>
+<h2> License</h2>
 
 <p>
 This project is for educational and research purposes.
@@ -211,4 +211,4 @@ This project is for educational and research purposes.
 
 <hr>
 
-<h2 align="center">✨ Built with LangChain + Gemini</h2>
+<h2 align="center"> Built with LangChain + Gemini</h2>
